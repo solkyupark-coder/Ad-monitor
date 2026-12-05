@@ -34,7 +34,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is an AI-rendered preview of the finished model. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.
@@ -86,7 +86,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is an AI-rendered preview of the finished model. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.
@@ -138,7 +138,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is an AI-rendered preview of the finished model. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.
@@ -190,7 +190,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is an AI-rendered preview of the finished model. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.
@@ -242,7 +242,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is an AI-rendered preview of the finished model. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.
@@ -294,7 +294,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is an AI-rendered preview of the finished model. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.
@@ -346,7 +346,7 @@ Updated December 2026: redrawn cut sheets with two window designs, cleaner roofs
 ★ PLEASE NOTE
 • This is a digital file. No physical item will be shipped.
 • Test your laser settings with the fit coupon first. Material thickness varies.
-• The first photo is a 3D preview from houscaper.xyz; the snow, trees, lights and sheep are scenery and not part of the kit. The line drawings come from the actual files.
+• The first photo is a 3D preview from houscaper.xyz. Its colours are a paint idea; the files cut plain wood, as in the line drawings, which come from the actual files.
 • Personal use. You may cut as many as you like for yourself and as gifts; please don't resell or share the files.
 
 Not sure these files fit your laser? Message me your machine model and bed size, and I'll tell you which sheet set to cut.

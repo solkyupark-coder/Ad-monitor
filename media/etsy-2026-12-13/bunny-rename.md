@@ -1,8 +1,9 @@
-# Bunny listings: rename "Stanford Bunny House" to "Voxel Bunny House"
+# Bunny rename + 10 MB file fix (v2, replaces the first list)
 
-For each listing: replace title, all 13 tags, description, all 7 photos (in order 01..07), and the digital file(s). Nothing else changes (price $3, category, etc.).
+For each bunny listing: replace title, all 13 tags, description, all 7 photos (order 01..07), and the digital files.
+DIGITAL FILES: delete every file the listing has now, then upload exactly the files listed (all under 10 MB). Price, category: unchanged.
 
-## bunny-castle  listing 4639092679  (DRAFT)
+## bunny-castle  listing 4639092679  (DRAFT, publish after)
 
 Title: Voxel Bunny House Laser Cut File, Voxel Rabbit Miniature in Stone Castle Style, SVG DXF Glowforge Pattern
 
@@ -17,9 +18,12 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-castle-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-castle-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-castle-2mm.zip
+Files (5):
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-castle-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-castle-3mm-guide-part2.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-castle-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-castle-2mm-guide-part2.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-castle-3d-print-stl.zip
 
 Description:
 ```
@@ -27,7 +31,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 94 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 5 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -71,8 +75,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-christmas-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-christmas-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-christmas.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-christmas-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-christmas-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-christmas-3d-print-stl.zip
 
 Description:
 ```
@@ -80,7 +86,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 99 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -124,7 +130,7 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-coast-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-coast-07-site.jpg
 
-Files:
+Files (1):
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-coast.zip
 
 Description:
@@ -177,8 +183,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-dutch-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-dutch-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-dutch.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-dutch-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-dutch-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-dutch-3d-print-stl.zip
 
 Description:
 ```
@@ -186,7 +194,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 83 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -230,7 +238,7 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-garden-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-garden-07-site.jpg
 
-Files:
+Files (1):
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-garden.zip
 
 Description:
@@ -283,8 +291,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-german-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-german-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-german.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-german-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-german-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-german-3d-print-stl.zip
 
 Description:
 ```
@@ -292,7 +302,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 99 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -336,8 +346,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-hanok-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-hanok-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-hanok.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-hanok-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-hanok-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-hanok-3d-print-stl.zip
 
 Description:
 ```
@@ -345,7 +357,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 107 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -389,8 +401,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-japan-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-japan-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-japan.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-japan-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-japan-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-japan-3d-print-stl.zip
 
 Description:
 ```
@@ -398,7 +412,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 96 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -442,7 +456,7 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-modern-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-modern-07-site.jpg
 
-Files:
+Files (1):
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-modern.zip
 
 Description:
@@ -480,7 +494,7 @@ These files come from houscaper.xyz, a house builder that runs in your browser. 
 Want your own animal or shape? Open houscaper.xyz, stack blocks into it, and the cut files are drawn for you.
 ```
 
-## bunny-newyork  listing 4639087630  (DRAFT)
+## bunny-newyork  listing 4639087630  (DRAFT, publish after)
 
 Title: Voxel Bunny House Laser Cut File, Voxel Rabbit Miniature in New York Brownstone Style, SVG DXF Glowforge Pattern
 
@@ -495,9 +509,12 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-newyork-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-newyork-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-newyork-2mm.zip
+Files (5):
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-newyork-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-newyork-3mm-guide-part2.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-newyork-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-newyork-2mm-guide-part2.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-newyork-3d-print-stl.zip
 
 Description:
 ```
@@ -505,7 +522,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 101 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 5 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -549,8 +566,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-persian-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-persian-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-persian.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-persian-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-persian-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-persian-3d-print-stl.zip
 
 Description:
 ```
@@ -558,7 +577,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 94 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -602,7 +621,7 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-timber-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-timber-07-site.jpg
 
-Files:
+Files (1):
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-timber.zip
 
 Description:
@@ -655,8 +674,10 @@ Photos:
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-viking-06-specs.jpg
 - https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/img/bunny-viking-07-site.jpg
 
-Files:
-- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-viking.zip
+Files (3):
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-viking-3mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-viking-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-bunny-house-viking-3d-print-stl.zip
 
 Description:
 ```
@@ -664,7 +685,7 @@ A chunky voxel rabbit built from blocks as a little house: ears up, back rounded
 
 Every joint is numbered, so each piece only fits one way, and the illustrated guide takes you from the base to the roof in 97 steps. Some trim pieces are glued on rather than slotted.
 
-★ WHAT YOU GET (instant download, one ZIP)
+★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
 • Cut sheets as SVG and DXF, for 3 mm AND 2 mm material (separate sets)
 • Illustrated step-by-step PDF assembly guide for each thickness
 • Fit-test coupon to dial in your kerf before cutting
@@ -692,3 +713,11 @@ These files come from houscaper.xyz, a house builder that runs in your browser. 
 
 Want your own animal or shape? Open houscaper.xyz, stack blocks into it, and the cut files are drawn for you.
 ```
+
+## savoye-newyork  listing 4639085291  (DRAFT, publish after)
+
+Only files change. Keep houscaper-villa-savoye-newyork-3mm.zip if it is already on the listing; remove any other 2mm file, then add:
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-villa-savoye-newyork-2mm.zip
+- https://raw.githubusercontent.com/solkyupark-coder/ad-monitor/claude/project-thread-aml0vl/media/etsy-2026-12-13/zips/houscaper-villa-savoye-newyork-2mm-guide-part2.zip
+
+In the description, change the line starting "★ WHAT YOU GET" to: ★ WHAT YOU GET (instant download, 3 ZIPs, because Etsy limits each file to 10 MB)
